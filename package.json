@@ -1,0 +1,17 @@
+{
+  "name": "one-network-maps",
+  "version": "1.0.0",
+  "description": "Roadworks vector tile extraction notes and helper script for one.network",
+  "main": "index.js",
+  "scripts": {
+    "extract": "node extract-roadworks.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@mapbox/vector-tile": "^2.0.4",
+    "pbf": "^4.0.1"
+  }
+}
